@@ -257,7 +257,7 @@
 (function () {
   const gallery = document.getElementById("gallery");
 
-  if (!window.VIDEOS || VIDEOS.length === 0) {
+  if (typeof VIDEOS === "undefined" || VIDEOS.length === 0) {
     gallery.innerHTML = `
       <div class="empty">
         <h2>No videos yet</h2>
