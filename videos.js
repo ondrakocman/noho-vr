@@ -19,6 +19,14 @@ const VIDEOS = [
     file: "2bfd41d1-5a15-4a9c-9a3a-9c2c520529ec.mp4",
     color: "#2563eb",
     rotation: -90
+  },
+  {
+    id: "noho-animation-02",
+    title: "NOHO Animation 02",
+    description: "360° architectural VR visualization",
+    file: "7c92debf-cf4f-41ea-a96b-a5091ae58a3f.mp4",
+    color: "#7c3aed",
+    rotation: -90
   }
 
   // ── Add more videos below ────────────────────────────────────────────────
